@@ -14,10 +14,10 @@ public class LeastCapacity{
         int sum = 0;
         for(int i = 0 ; i < arr.length ; i++){
             if(sum+arr[i] <= capacityPerDay){
-                sum+=arr[i];
+                sum += arr[i];
             }else{
                 day++;
-                sum=arr[i];
+                sum = arr[i];
             }
         }
         if(day <= totalDays){
