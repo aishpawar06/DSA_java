@@ -22,7 +22,7 @@ public class ContainsDuplicateII{
         }
         return false;
     }
-
+    
     public static void main(String[] args) {
         int[] nums = {1,2,3,1,2,3};
         int k = 2;
